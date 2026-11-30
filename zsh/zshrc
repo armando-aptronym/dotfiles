@@ -1,7 +1,6 @@
 # NAV
 alias cdd='cd ~/Developer/'
 alias cda='cd ~/Developer/AIGM'
-alias cdr='cd ~/Developer/render-beam'
 alias ls='ls -alh'
 
 # CLAUDE
