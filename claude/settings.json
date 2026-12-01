@@ -25,7 +25,7 @@
     "type": "command",
     "command": "~/.claude/statusline.sh"
   },
+  "feedbackDrafts": "off",
   "theme": "dark",
-  "agentPushNotifEnabled": true,
-  "feedbackDrafts": "off"
+  "agentPushNotifEnabled": true
 }
